@@ -4,7 +4,8 @@ freecode reads this file before every change. Add anything it should always reme
 
 ## Portfolio (Anurag Raghatwan)
 
-- Five pages: `index.html` (hero), `skills.html`, `work.html`, `about.html`, `contact.html`; wired in `vite.config.ts` `rollupOptions.input`. Shared shell/animation code in `src/shell.ts`; page-specific styles in `src/pages.css`.
+- Two live pages + a redirect: `index.html` (redirects to `story.html`), `story.html` and `work.html`; wired in `vite.config.ts` `rollupOptions.input`. The old Home/Skills/About/Contact pages are deleted; nav on every page is only Work + Story. Site entry is the comic.
+- `story.html` is standalone: its own `src/story.css` (cream paper theme, does not load `style.css`) and `src/story.ts` (scroll progress → `--p`, caption reveals, chapter counter). Panels live in `src/assets/story/`; art is AI-assisted, so keep the footer credit.
 - Content rules: only use the facts Anurag supplied. Never invent employers, job titles, or completed certifications (eJPT is "pursuing", Splunk/Detection Eng = learning).
 - Background: crane flock adapted from Pawan-webdeveloper/Ascii-Animals-extension (MIT). Source in `src/ascii/cranes.ts`; options passed from `src/main.ts`. Fonts are Geist/Geist Mono (OFL) in `src/fonts`.
 - Styling: `src/style.css` (tokens, shell, typography, cards) + `src/pages.css` (page-specific); dark glass theme; breakpoints at 620px and a short-screen (max-height 820px) compaction.

@@ -7,11 +7,9 @@ flock in the background and a draggable 3D GitHub contribution terrain.
 
 | Page | File | What's on it |
 | --- | --- | --- |
-| Home | `index.html` | Name, rotating role line, focus areas, quick links |
-| Skills | `skills.html` | Stack breakdown, GitHub activity terrain, security focus, toolkit |
+| Story (entry) | `index.html` | Thin redirect to `story.html` |
+| Story | `story.html` | Scroll-driven comic: one Tuesday in eight illustrated panels |
 | Work | `work.html` | Featured projects and open-source contributions |
-| About | `about.html` | Bio, timeline, certifications, interests |
-| Contact | `contact.html` | Email copy, links, message form |
 
 ## Running it
 

@@ -1,4 +1,11 @@
 @font-face {
+  font-family: "Charles Rosie";
+  src: url("./fonts/CharlesRosie-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
   font-family: "Geist";
   src: url("./fonts/Geist-Variable.woff2") format("woff2");
   font-weight: 100 900;
@@ -171,10 +178,11 @@ a {
 .mast h1 {
   align-self: center;
   margin: 0;
-  font-size: clamp(44px, 9.6vw, 156px);
-  font-weight: 700;
-  line-height: 0.85;
-  letter-spacing: -0.045em;
+  font-family: "Charles Rosie", "Geist", Georgia, serif;
+  font-size: clamp(52px, 11vw, 178px);
+  font-weight: 400;
+  line-height: 0.82;
+  letter-spacing: -0.015em;
 }
 
 .mast h1 em {

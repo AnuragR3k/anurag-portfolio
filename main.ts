@@ -1,0 +1,1 @@
+// entry point — black background only

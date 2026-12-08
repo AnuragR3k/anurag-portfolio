@@ -1,7 +1,7 @@
 # Anurag Raghatwan — Portfolio
 
-Personal portfolio site: a dark, glassy five-page site with an animated ASCII crane
-flock in the background and a draggable 3D GitHub contribution terrain.
+Personal portfolio site: a scroll-driven, print-style comic about one ordinary
+Tuesday, told in eight illustrated panels.
 
 ## Pages
 
@@ -9,7 +9,6 @@ flock in the background and a draggable 3D GitHub contribution terrain.
 | --- | --- | --- |
 | Story (entry) | `index.html` | Thin redirect to `story.html` |
 | Story | `story.html` | Scroll-driven comic: one Tuesday in eight illustrated panels |
-| Work | `work.html` | Featured projects and open-source contributions |
 
 ## Running it
 

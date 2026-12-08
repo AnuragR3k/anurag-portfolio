@@ -1,27 +1,13 @@
 {
   "name": "anurag-portfolio",
-  "version": "0.0.0",
   "private": true,
-  "type": "module",
   "scripts": {
-    "dev": "vp dev",
-    "build": "vp run typecheck && vp build",
-    "preview": "vp preview",
-    "typecheck": "tsrs --noEmit",
-    "lint": "vp lint",
-    "fmt": "vp fmt"
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
   },
   "devDependencies": {
-    "tsrs": "0.25.0-ts7.1.0-beta",
-    "typescript": "~7.0.2",
-    "vite": "catalog:",
-    "vite-plus": "catalog:"
+    "vite": "^5.4.0"
   },
-  "devEngines": {
-    "packageManager": {
-      "name": "pnpm",
-      "version": "12.21.0",
-      "onFail": "download"
-    }
-  }
+  "packageManager": "pnpm@9.0.0"
 }
